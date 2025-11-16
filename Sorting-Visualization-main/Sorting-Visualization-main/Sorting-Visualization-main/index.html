@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+    <h1 align="center">Sorting Visualizer</h1>
+        <div class="row">
+            <div id="in" class="input-container">
+                <div class="input-group">
+                    <label for="arr_sz">Size</label>
+                    <input id="arr_sz" type="number" min="5" max="100" step="1" value="20">
+                </div>
+
+                <div class="input-group">
+                        <label for="speed_input">Speed</label>
+                        <input id="speed_input" type="range" min="1" max="400" step="1" value="50">
+                </div>
+                <button type="button" class="btn newArray">New Array</button>
+            </div>
+
+            <div id="butt" class="button-grid">
+                <h3 class="sort-heading">Sorting Algorithms</h3>
+
+                <button type="button" class="btn bubbleSort">Bubble Sort</button>
+                <button type="button" class="btn selectionSort">Selection Sort</button>
+                <button type="button" class="btn insertionSort">Insertion Sort</button>
+                <button type="button" class="btn quickSort">Quick Sort</button>
+                <button type="button" class="btn mergeSort">Merge Sort</button>
+                <button type="button" class="btn heapSort">Heap Sort</button>
+            </div>
+
+            <div id="timeComplexityBox" class="time-box">
+               <p><strong>Time Complexity Analysis:</strong></p>
+               <p id="Complexity">Run the sort to analyze...</p>
+            </div>
+
+        </div>
+
+<body class="p-3 mb-2 bg-dark text-white">
+    
+    <div id="barBox" class="bar-box">
+        <div id="bars" class="flex-container"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js" integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0" crossorigin="anonymous"></script>
+    <script src="js_files/sorting.js"></script>
+    <script src="js_files/bubble.js"></script>
+    <script src="js_files/insertion.js"></script>
+    <script src="js_files/merge.js"></script>
+    <script src="js_files/quick.js"></script>
+    <script src="js_files/heap.js"></script>
+    <script src="js_files/selection.js"></script>
+</body>
+</html>
